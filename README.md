@@ -11,6 +11,23 @@ for a path, held at a propagation node, or crossing a LoRa link at a few
 hundred bytes a second. This plugin makes that state visible to the person
 holding the phone, in short lines they can act on.
 
+## Why this exists
+
+Imperium Softworks builds communications for the moments when the normal ones
+fail. Our first focus is the expected major Istanbul earthquake, one of the
+most serious urban disaster risks in the world: a 2016 study put the chance of
+an M>7.3 earthquake affecting Istanbul within 30 years at about 47%
+([Murru et al., 2016](https://pubs.usgs.gov/publication/70174292)). When the
+cell networks and the internet go down, search and rescue teams, medical staff
+and coordinators still need to find each other, share positions, and know
+whether a message got through. This plugin brings a resilient mesh network into
+ATAK for that work: civil emergency response, search and rescue and
+humanitarian aid, from the street to the hospital.
+
+[Imperium Softworks](https://imperiumsoftworks.com) ·
+[Hardware](https://imperiumsoftworks.com/hardware/) ·
+[Kurumlar için (Turkish)](https://imperiumsoftworks.com/tr/kurumlar)
+
 ## How it relates to its siblings
 
 | | this repository | `urban-tak` | `microReticulum_Firmware` | `columba` |
@@ -57,6 +74,14 @@ hashes, identities, keys or passphrases -- not in code, tests, fixtures, commit
 messages or issue text. It handles identity and reachability, so it is held to
 a stricter standard than a map plugin: **it may name the concepts, never the
 fleet.** Test data is synthetic.
+
+## Permitted use
+
+This plugin is built on [Reticulum](https://reticulum.network) and LXMF. Their
+licence forbids use in any system that includes the ability to purposefully do
+harm to human beings, and use in creating AI or machine-learning training
+datasets. This plugin carries the same terms: it is for civil and humanitarian
+use.
 
 ## Licence
 
