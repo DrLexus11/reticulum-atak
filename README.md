@@ -16,8 +16,9 @@ holding the phone, in short lines they can act on.
 Imperium Softworks builds communications for the moments when the normal ones
 fail. Our first focus is the expected major Istanbul earthquake, one of the
 most serious urban disaster risks in the world: a 2016 study put the chance of
-an M>7.3 earthquake affecting Istanbul within 30 years at about 47%
-([Murru et al., 2016](https://pubs.usgs.gov/publication/70174292)). When the
+an M>7.3 earthquake affecting Istanbul within 30 years at about 47% when time
+dependence and stress transfer are included, and 35% on a time-independent
+model ([Murru et al., 2016](https://pubs.usgs.gov/publication/70174292)). When the
 cell networks and the internet go down, search and rescue teams, medical staff
 and coordinators still need to find each other, share positions, and know
 whether a message got through. This plugin brings a resilient mesh network into
@@ -77,11 +78,22 @@ fleet.** Test data is synthetic.
 
 ## Permitted use
 
-This plugin is built on [Reticulum](https://reticulum.network) and LXMF. Their
-licence forbids use in any system that includes the ability to purposefully do
-harm to human beings, and use in creating AI or machine-learning training
-datasets. This plugin carries the same terms: it is for civil and humanitarian
-use.
+This plugin works with [Reticulum](https://reticulum.network) and LXMF: today
+through Columba's bound service, and in the planned standalone build by
+bundling them (`docs/Standalone.md`). Both are under the Reticulum License,
+which says:
+
+> - The Software shall not be used in any kind of system which includes amongst
+>   its functions the ability to purposefully do harm to human beings.
+>
+> - The Software shall not be used, directly or indirectly, in the creation of
+>   an artificial intelligence, machine learning or language model training
+>   dataset, including but not limited to any use that contributes to the
+>   training or development of such a model or algorithm.
+
+We build this plugin for civil and humanitarian use, in keeping with those
+terms. Its own licence is not yet chosen (below); when it is, it will carry
+them.
 
 ## Licence
 
